@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odyssey — Parallel Greek / English</title><style>
+body { font-family: Georgia, 'Times New Roman', serif; max-width: 760px; margin: 0 auto; padding: 2em 1.2em; line-height: 1.6; color: #1a1a1a; background: #fff; }
+h1 { font-size: 1.6em; }
+.note { color: #444; }
+.toggle { margin: 1em 0; }
+.toggle button { font-family: inherit; font-size: 1em; padding: 0.3em 0.9em; margin-right: 0.4em; cursor: pointer; background: #eee; border: 1px solid #999; border-radius: 4px; }
+.toggle button.active { background: #1a1a1a; color: #fff; }
+nav { margin: 1.5em 0; }
+nav a { margin-right: 1em; }
+.verse { margin: 0 0 0.9em 0; }
+.verse .num { font-weight: bold; margin-right: 0.5em; }
+.verse .greek { font-size: 1.12em; }
+.verse .eng { color: #333; }
+.verse.deleted { background: #f6f3ec; padding: 0.2em 0.4em; border-left: 3px solid #b8a06a; }
+.booklist { list-style: none; padding: 0; }
+.booklist li { margin: 0.4em 0; }
+</style></head>
+<body><h1>Odyssey — Parallel Greek / English</h1><p class='note'>Literal translation. Greek text: West's Teubner edition (2017), main text plus the 79 verses West deleted, restored in their places. Two word orders, same words: <b>Fluid</b> puts the English words in natural English order; <b>Literal</b> keeps Homer's word order. Use the toggle to switch. Verses marked † are the ones West deleted from his main text, restored here.</p><div class="toggle">Word order: <button data-order="fluid" onclick="setOrder('fluid')">Fluid word order</button><button data-order="literal" onclick="setOrder('literal')">Literal word order</button></div>
+<ul class="booklist"><li><a href="chapters/odyssey_ch01.html">Book 1 (α)</a> — 444 verses</li><li><a href="chapters/odyssey_ch02.html">Book 2 (β)</a> — 434 verses</li><li><a href="chapters/odyssey_ch03.html">Book 3 (γ)</a> — 497 verses</li><li><a href="chapters/odyssey_ch04.html">Book 4 (δ)</a> — 847 verses</li><li><a href="chapters/odyssey_ch05.html">Book 5 (ε)</a> — 493 verses</li><li><a href="chapters/odyssey_ch06.html">Book 6 (ζ)</a> — 331 verses</li><li><a href="chapters/odyssey_ch07.html">Book 7 (η)</a> — 347 verses</li><li><a href="chapters/odyssey_ch08.html">Book 8 (θ)</a> — 586 verses</li><li><a href="chapters/odyssey_ch09.html">Book 9 (ι)</a> — 566 verses</li><li><a href="chapters/odyssey_ch10.html">Book 10 (κ)</a> — 574 verses</li><li><a href="chapters/odyssey_ch11.html">Book 11 (λ)</a> — 640 verses</li><li><a href="chapters/odyssey_ch12.html">Book 12 (μ)</a> — 453 verses</li><li><a href="chapters/odyssey_ch13.html">Book 13 (ν)</a> — 440 verses</li><li><a href="chapters/odyssey_ch14.html">Book 14 (ξ)</a> — 533 verses</li><li><a href="chapters/odyssey_ch15.html">Book 15 (ο)</a> — 557 verses</li><li><a href="chapters/odyssey_ch16.html">Book 16 (π)</a> — 481 verses</li><li><a href="chapters/odyssey_ch17.html">Book 17 (ρ)</a> — 606 verses</li><li><a href="chapters/odyssey_ch18.html">Book 18 (σ)</a> — 428 verses</li><li><a href="chapters/odyssey_ch19.html">Book 19 (τ)</a> — 604 verses</li><li><a href="chapters/odyssey_ch20.html">Book 20 (υ)</a> — 394 verses</li><li><a href="chapters/odyssey_ch21.html">Book 21 (φ)</a> — 434 verses</li><li><a href="chapters/odyssey_ch22.html">Book 22 (χ)</a> — 501 verses</li><li><a href="chapters/odyssey_ch23.html">Book 23 (ψ)</a> — 372 verses</li><li><a href="chapters/odyssey_ch24.html">Book 24 (ω)</a> — 548 verses</li></ul>
+<p class="note">Total: 12,110 verses. Greek text: West (Teubner 2017). Downloads: <a href="downloads/Homer_Odyssey_West_Greek.txt">Greek main text</a> · <a href="downloads/Homer_Odyssey_West_deleted_verses.txt">Deleted verses (Greek)</a> · <a href="downloads/Homer_Odyssey_West_deleted_verses_translation.txt">Deleted verses + literal translation</a></p>
+<script>
+function setOrder(order) {
+  document.querySelectorAll('.eng').forEach(function(el) {
+    el.textContent = el.dataset[order];
+  });
+  document.querySelectorAll('.toggle button').forEach(function(b) {
+    b.classList.toggle('active', b.dataset.order === order);
+  });
+  try { localStorage.setItem('odyssey-word-order', order); } catch (e) {}
+}
+document.addEventListener('DOMContentLoaded', function() {
+  var saved = null;
+  try { saved = localStorage.getItem('odyssey-word-order'); } catch (e) {}
+  setOrder(saved === 'literal' ? 'literal' : 'fluid');
+});
+</script></body></html>
