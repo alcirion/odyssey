@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odyssey — Parallel Greek / English</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+h1 { font-size: 1.8rem; font-weight: 400; text-align: center; margin: 0 0 0.6rem; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; max-width: 760px; margin: 0.6rem auto; }
+.toggle { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin: 1.25rem 0 1.75rem; flex-wrap: wrap; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
+.toggle button { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; margin: 0; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+.toggle button:hover { background: #f0eeea; }
+.toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+a { color: var(--accent); }
+.verse { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.65rem; margin: 0 0 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+.verse br { display: none; }
+.verse .num { grid-column: 1; grid-row: 1 / span 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.9rem; text-align: right; }
+.verse .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--greek-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+.verse .eng { grid-column: 2; font-size: 1.2rem; line-height: 1.7; color: var(--text); padding: 0 0.25rem; }
+.verse.deleted .greek { background: #efe7d3; border-left: 3px solid #b8a06a; }
+.booklist { list-style: none; padding: 0; text-align: center; font-size: 1.15rem; }
+.booklist li { margin: 0.5rem 0; }
+.booklist a { text-decoration: none; }
+.booklist a:hover { text-decoration: underline; }
+p > a[href="#top"] { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+@media (max-width: 700px) { .verse { grid-template-columns: 2rem 1fr; } }
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%231f5f6b'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3E%E1%BD%88%3C/text%3E%3C/svg%3E"></head>
+<body><h1>Odyssey — Parallel Greek / English</h1><p class='note'>Literal translation. Greek text: West's Teubner edition (2017), main text plus the 79 verses West deleted, restored in their places. Two word orders, same words: <b>Fluid</b> puts the English words in natural English order; <b>Literal</b> keeps Homer's word order. Use the toggle to switch. Verses marked † are the ones West deleted from his main text, restored here.</p><div class="toggle">Word order: <button data-order="fluid" onclick="setOrder('fluid')">Fluid word order</button><button data-order="literal" onclick="setOrder('literal')">Literal word order</button></div>
+<ul class="booklist"><li><a href="chapters/odyssey_ch01.html">Book 1 (α)</a> — 444 verses</li><li><a href="chapters/odyssey_ch02.html">Book 2 (β)</a> — 434 verses</li><li><a href="chapters/odyssey_ch03.html">Book 3 (γ)</a> — 497 verses</li><li><a href="chapters/odyssey_ch04.html">Book 4 (δ)</a> — 847 verses</li><li><a href="chapters/odyssey_ch05.html">Book 5 (ε)</a> — 493 verses</li><li><a href="chapters/odyssey_ch06.html">Book 6 (ζ)</a> — 331 verses</li><li><a href="chapters/odyssey_ch07.html">Book 7 (η)</a> — 347 verses</li><li><a href="chapters/odyssey_ch08.html">Book 8 (θ)</a> — 586 verses</li><li><a href="chapters/odyssey_ch09.html">Book 9 (ι)</a> — 566 verses</li><li><a href="chapters/odyssey_ch10.html">Book 10 (κ)</a> — 574 verses</li><li><a href="chapters/odyssey_ch11.html">Book 11 (λ)</a> — 640 verses</li><li><a href="chapters/odyssey_ch12.html">Book 12 (μ)</a> — 453 verses</li><li><a href="chapters/odyssey_ch13.html">Book 13 (ν)</a> — 440 verses</li><li><a href="chapters/odyssey_ch14.html">Book 14 (ξ)</a> — 533 verses</li><li><a href="chapters/odyssey_ch15.html">Book 15 (ο)</a> — 557 verses</li><li><a href="chapters/odyssey_ch16.html">Book 16 (π)</a> — 481 verses</li><li><a href="chapters/odyssey_ch17.html">Book 17 (ρ)</a> — 606 verses</li><li><a href="chapters/odyssey_ch18.html">Book 18 (σ)</a> — 428 verses</li><li><a href="chapters/odyssey_ch19.html">Book 19 (τ)</a> — 604 verses</li><li><a href="chapters/odyssey_ch20.html">Book 20 (υ)</a> — 394 verses</li><li><a href="chapters/odyssey_ch21.html">Book 21 (φ)</a> — 434 verses</li><li><a href="chapters/odyssey_ch22.html">Book 22 (χ)</a> — 501 verses</li><li><a href="chapters/odyssey_ch23.html">Book 23 (ψ)</a> — 372 verses</li><li><a href="chapters/odyssey_ch24.html">Book 24 (ω)</a> — 548 verses</li></ul>
+<p class="note">Total: 12,110 verses. Greek text: West (Teubner 2017). Downloads: <a href="downloads/Homer_Odyssey_West_Greek.txt">Greek main text</a> · <a href="downloads/Homer_Odyssey_West_deleted_verses.txt">Deleted verses (Greek)</a> · <a href="downloads/Homer_Odyssey_West_deleted_verses_translation.txt">Deleted verses + literal translation</a></p>
+<script>
+function setOrder(order) {
+  document.querySelectorAll('.eng').forEach(function(el) {
+    el.textContent = el.dataset[order];
+  });
+  document.querySelectorAll('.toggle button').forEach(function(b) {
+    b.classList.toggle('active', b.dataset.order === order);
+  });
+  try { localStorage.setItem('odyssey-word-order', order); } catch (e) {}
+}
+document.addEventListener('DOMContentLoaded', function() {
+  var saved = null;
+  try { saved = localStorage.getItem('odyssey-word-order'); } catch (e) {}
+  setOrder(saved === 'literal' ? 'literal' : 'fluid');
+});
+</script></body></html>
