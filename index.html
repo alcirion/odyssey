@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homer, Odyssey — Parallel Greek / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    .verse { grid-template-columns: 1fr 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.2rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+      .verse { padding: 0.15rem 0; border: 0; }
+    .del .latin, .del .english { color: var(--muted, #6b6558); font-style: italic; }
+    .del .verse-num::after { content: "†"; }
+    .note { max-width: 900px; margin: 0 auto 1rem; padding: 0 1rem; font-size: 0.9rem; color: var(--muted, #6b6558); }
+    .nav.chs a { display: inline-block; margin: 0.4rem 0.7rem; font-size: 1.1rem; }
+  </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%231f5f6b'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3E%E1%BD%88%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header>
+    <h1>Homer — Odyssey</h1>
+    <p class="subtitle">Literal translation from the Greek text of M. L. West · Parallel edition · books available: 3 of 24</p>
+  </header>
+  <div class="nav">
+    <a href="../index.html">← Classical translations</a>
+  </div>
+  <p class="note">Verses marked † are deleted by M. L. West (Teubner, 2017) from his main text and are restored here from his apparatus, in their traditional places. Verse numbers are West's.</p>
+  <div class="nav chs">
+    <a href="books/book01.html">1</a>
+    <a href="books/book02.html">2</a>
+    <a href="books/book03.html">3</a>
+  </div>
+  <footer>Greek text: M. L. West, Teubner 2017</footer>
+</body>
+</html>
